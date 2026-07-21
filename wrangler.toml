@@ -1,0 +1,18 @@
+# Porchlight CP0 — chat Worker + D1 binding.
+#
+# Setup:
+#   1. wrangler d1 create porchlight        → paste the returned database_id below
+#   2. wrangler d1 migrations apply porchlight --local   (or --remote for deploy)
+#   3. wrangler secret put ANTHROPIC_API_KEY             (never commit the key;
+#      for local dev put ANTHROPIC_API_KEY=sk-... in .dev.vars, which is gitignored)
+
+name = "porchlight"
+main = "worker/src/index.ts"
+compatibility_date = "2026-07-01"
+compatibility_flags = ["nodejs_compat"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "porchlight"
+database_id = "REPLACE_WITH_DATABASE_ID"
+migrations_dir = "migrations"

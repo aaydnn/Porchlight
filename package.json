@@ -1,0 +1,19 @@
+{
+  "name": "porchlight",
+  "version": "0.0.1",
+  "private": true,
+  "description": "After-hours conversational intake widget for small professional offices (CP0 skeleton)",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.112.4"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20260714.0",
+    "typescript": "^5.5.0",
+    "wrangler": "^4.0.0"
+  }
+}
